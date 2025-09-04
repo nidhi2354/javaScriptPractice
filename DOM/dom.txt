@@ -1,0 +1,69 @@
+*******DOM******
+dom  - Document Object Model
+The Document Object Model (DOM) is a programming interface for web documents, specifically HTML and XML. It represents the structure of a document as a tree of objects, where each part of the document (elements, attributes, text, etc.) is represented as a node in the tree. 
+
+
+* DOM allows you to interact with and manipulate web pages dynamically.
+
+*********Access and select elements:********
+*Find specific HTML elements within the document using methods like getElementById(), getElementsByClassName(), querySelector(), and querySelectorAll().
+
+*********Modify content:************
+*Change the text content of elements (textContent, innerText), modify attributes (setAttribute()), or update inline CSS styles (style property).
+
+**********Manipulate structure:**********
+Create new elements (createElement()),
+append them to existing elements (appendChild()),
+insert them before or after other elements (insertBefore()),
+or remove them (removeChild()).
+
+*********Handle events: ****************
+Respond to user interactions like clicks (onclick),
+form submissions (onsubmit),
+or keyboard input (onkeydown) by attaching event listeners (addEventListener()).
+Essentially, the DOM provides a bridge between the static HTML structure of a webpage and the dynamic capabilities of JavaScript, 
+enabling the creation of interactive and responsive web experiences.
+
+
+
+1-  What is the DOM, and how does it relate to HTML?
+ans =>  The Document Object Model (DOM) is a programming interface for web documents, specifically HTML and XML. It represents the structure of a document as a tree of objects, where each part of the document (elements, attributes, text, etc.) is represented as a node in the tree. 
+
+2-  How can you access elements in the DOM using JavaScript?
+*document.getElementById(id):-  This method retrieves a single element by its unique id attribute. It returns the element object if found, or null if no element with the specified ID exists.
+
+ const myElement = document.getElementById('myUniqueId');
+
+*document.getElementsByClassName(className):- This method returns an HTMLCollection of all elements that have the specified class name.
+
+const elementsByClass = document.getElementsByClassName('myClass');
+    // You can iterate through the collection:
+    for (let i = 0; i < elementsByClass.length; i++) {
+        console.log(elementsByClass[i]);
+    }
+
+*document.getElementsByTagName(tagName): Similar to getElementsByClassName, this method returns an HTMLCollection of all elements with the specified tag name (e.g., 'div', 'p', 'span').
+
+    const paragraphs = document.getElementsByTagName('p');
+
+*document.querySelector(cssSelector): This method returns the first element that matches the specified CSS selector. 
+
+    const firstParagraph = document.querySelector('p');
+    const specificElement = document.querySelector('#myUniqueId .nestedClass');
+
+* document.querySelectorAll(cssSelector): This method returns a NodeList containing all elements that match the specified CSS selector.
+
+    const allListItems = document.querySelectorAll('ul li');
+
+*DOM Traversal Properties: You can also access elements relative to an existing element using properties like parentElement, children, firstElementChild, lastElementChild, nextElementSibling, and previousElementSibling.
+
+    const childElement = parentElement.firstElementChild;
+    const siblingElement = currentElement.nextElementSibling;
+
+3-  What is the purpose of the querySelector method, and how does it differ from querySelectorAll?
+ans=> The querySelector method returns the first element in the document that matches a specified CSS selector, while querySelectorAll returns all matching elements as a NodeList. In essence, querySelector is used for single element retrieval, while querySelectorAll is for selecting multiple elements. 
+
+4- Explain the concept of event bubbling and how it impacts event handling in the DOM.
+Event bubbling is a fundamental concept in JavaScript DOM event handling where an event triggered on an element first gets handled by that element, then by its parent, and so on, up to the document root
+
+5- How do you stop event propagation in the DOM?

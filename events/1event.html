@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Events</title>
+</head>
+<body>
+  <h1>this page is practice events</h1>
+  <div class = "list">
+    <ul>
+      <li><button id ="first">firstButton</button></li>
+
+
+      <li><button id = "second">SecondButton</button></li>
+      <li>tablet</li>
+      <li>computer</li>
+    </ul>
+  </div>
+</body>
+
+<script>
+   /*
+    note - onClick event  me morethan information  nhi milti hai
+
+    so use eventListner  onclick ke sath sath propogation ki ability deta hai
+   */
+
+
+  // document.getElementById('first').onclick = function(){
+  //   alert("this is my first event expression")
+  // }
+
+
+  // attachEvent()
+// jQuery - on 
+
+
+  //type, timestamps , defautPrevent
+  // target, toElement, srcElement, currentTarget,
+ // clientX, clientY, screenX, screenY
+ // altkey,ctrlKey, shiftKey, keyCode
+
+  document.getElementById('first').addEventListener('click',function(e){
+    console.log("clicked inside the ul")
+  },false)
+
+  document.getElementById('second').addEventListener('click',function(e){
+    console.log("second button click")
+  })
+
+
+// event propogation  of two context
+// 1) event bubbling
+// 2) event Capcturing
+
+
+
+
+</script>
+</html>

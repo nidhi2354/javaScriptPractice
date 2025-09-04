@@ -1,0 +1,34 @@
+oops => Object oriented Programming language
+oops is a programming paradigm  based on the  concepts of objects , which can contain  data and methods.
+
+//or
+
+Object-Oriented Programming (OOP) in JavaScript helps organize code into reusable, self-contained units called objects.
+
+clsses => class is a blueprint or templet  that define properties(data) and behaviour(methods) that objects of that class will have.
+
+
+//***** a constructor => is a special function or method used to create and initialize objects. It defines the properties and behaviors that will belong to new instances of a particular type. 
+There are two primary ways constructors are used in JavaScript: Constructor Functions (Pre-ES6).
+Before ES6 (ECMAScript 2015) introduced class syntax, constructor functions were the standard way to create objects with shared properties and methods. These are regular JavaScript functions invoked with the new keyword.
+
+
+
+
+objects=> is an inctance of a class, representing a real word entity  with its  own unique set of values for the properties defined in the class. 
+
+
+Encapsulation:
+The bundling of data and the methods that operate on that data within a single unit (the class), and restricting direct access to some of the object's components. This hides the internal implementation details and protects data integrity.
+
+
+Inheritance:
+A mechanism where a new class (subclass or derived class) can inherit properties and behaviors from an existing class (superclass or base class). This promotes code reusability and establishes an "is-a" relationship between classes.
+
+
+Polymorphism:
+The ability of an object to take on many forms. In OOP, this often refers to the ability of objects of different classes to be treated as objects of a common type, and for methods with the same name to behave differently based on the object's actual type at runtime (method overriding) or compile-time (method overloading, where supported).
+
+
+Abstraction:
+The process of hiding complex implementation details and showing only the essential features of an object. This focuses on what an object does rather than how it does it, simplifying the design and use of classes.

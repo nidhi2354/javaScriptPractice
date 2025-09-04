@@ -1,0 +1,87 @@
+javascript 
+    - synchonus
+    - single threaded
+
+
+** execution context
+    execute one line of code one time
+       1-console.log()
+       2-console.log()
+
+    note => each operation waits for last one by one complete before executions
+
+
+
+** Blocking code vs nonBlocking code
+//Blocking code - block the folw of program
+// read file async
+
+// nonBlocking code - does not block execution 
+//  read file async
+
+
+/**********************************
+**What is async/await?
+async/await is a special syntax introduced in JavaScript to work with Promises in a more readable and synchronous-looking way. 
+
+**How does async keyword work?
+The async keyword is used before a function declaration to indicate that the function will contain asynchronous operations and will always return a Promise. 
+
+**How does await keyword work?
+The await keyword can only be used inside async functions. It pauses the execution of the function until a Promise is resolved, making the asynchronous code appear more sequential. 
+
+**What are the benefits of using async/await?
+It simplifies the syntax for working with Promises, making asynchronous code easier to read, write, and debug. It eliminates the need for .then() and .catch() chains and improves code readability. 
+
+**Relationship with Promises:
+async/await is built on top of Promises. Every async function implicitly returns a Promise. await can only be used with Promises or values that can be converted to Promises. 
+
+**Error Handling:
+Errors within async functions can be handled using standard try...catch blocks, making error management more straightforward compared to using multiple .then() and .catch() for different error scenarios. 
+
+
+/**************************
+Morphis law ->
+ "Anything that can go wrong, will go wrong." 
+
+
+
+
+
+ /*********************************************
+ synchronous and asynchronous execution defines how code is processed and when different parts of a program can run.
+
+ **************************Synchronous :****************
+ * Synchronous code executes sequentially, line by line. Each operation must complete before the next one can begin.
+
+ *Blocking Behavior:
+If a synchronous operation is time-consuming (e.g., a complex calculation or a synchronous file read), it will block the entire execution thread, causing the application to become unresponsive until the operation finishes.
+
+*Simplicity:
+Synchronous code is generally easier to understand and debug due to its straightforward, predictable flow.
+
+*Use Cases:
+Suitable for small, quick tasks that do not involve significant delays or external resource interactions. 
+
+
+********************Asynchronous:****************************
+*Execution Model:
+Asynchronous code allows operations to run independently without blocking the main execution thread. While an asynchronous task is pending (e.g., waiting for data from a server), other parts of the program can continue to execute.
+
+*Non-Blocking Behavior:
+This non-blocking nature enhances performance and responsiveness, especially in web applications where user interaction and data fetching are common.
+
+*Complexity:
+Asynchronous code can be more complex to write and manage due to the need for mechanisms to handle the completion of operations that happen at an unpredictable time.
+
+*Common Patterns:
+*JavaScript provides specific constructs to manage asynchronous operations, including:
+
+*Callbacks: Functions passed as arguments to other functions, executed once the asynchronous operation completes.
+
+Promises: Objects representing the eventual completion (or failure) of an asynchronous operation and its resulting value.
+
+Async/Await: Syntactic sugar built on Promises, allowing asynchronous code to be written in a more synchronous-like, readable style.
+
+Use Cases:
+Essential for tasks involving I/O operations (like fetching data from APIs, reading files), user interface updates, or any operation that might introduce a significant delay.

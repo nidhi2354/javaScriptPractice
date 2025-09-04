@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inheritance Concept</title>
+</head>
+<body>
+
+  <script>
+    /*
+ *Inheritance*****
+
+ inheritance is passing down properties & methods from parent class to child class.
+ * 
+ syntax
+
+ class Parent{
+
+ }
+ class Child extends Parent{
+
+ }
+
+
+
+ **** if child & parent have same method, child's method will be used(Method Overriding)
+
+
+
+
+ *** super Keyword**
+ the super  keyword is used to call the constructor  of its parent class to access the parent's properties and methods.
+
+ super(arg)//calls Parent's construtor
+ super.parentMethod(args)
+ * */
+
+
+
+
+//  class Parent {
+//   hello(){
+//     console.log("hello parent")
+//   }
+//  }
+
+//  class Child extends Parent{
+//   task(){
+//     console.log("hello child ")
+//   }
+//  }
+
+//  let obj = new Child();
+
+
+
+// class Person {
+//   constructor(name){
+//     this.name = name;
+//   }
+//   post(){
+//     console.log("person  do some images post every day");
+//   }
+
+//   seen(){
+//     console.log("person can  be every meassgae seen");
+//   }
+
+// }
+
+// class Creator extends Person{
+//   uploadedContent(){
+//     console.log("content creator upload new content daily.")
+//   }
+// }
+
+
+class Person {
+  constructor(){
+    console.log("this is person class")
+  }
+}
+
+class Engineer extends Person{
+  constructor(branch){
+    console.log("enter child constructor");
+    super(); // to invoke parent class constructor
+    this.branch = branch;
+    console.log("exit child constructor");
+  }
+  work(){
+    console.log("Solve problems, build  something")
+  }
+}
+
+let enjObj = new Engineer("chemical eng")
+
+  </script>
+  
+</body>
+</html>

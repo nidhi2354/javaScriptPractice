@@ -1,0 +1,338 @@
+1. What is JavaScript? How is it different from Java?
+ans---JavaScript is a lightweight, interpreted programming language used to make web pages interactive.
+It runs in the browser (client-side) and is mainly used for DOM manipulation, event handling, and API interactions.
+
+| JavaScript           | Java                  |
+| -------------------- | --------------------- |
+| Interpreted language | Compiled language     |
+| Runs in the browser  | Runs on JVM           |
+| Dynamically typed    | Statically typed      |
+| Used for web pages   | Used for applications |
+
+
+//2. Difference between var, let, and const?
+var - functionscope,Reassignable,Redeclarable,(hoisting-  yes undefined)
+let - BlockScope, Reassignable , bot not Redeclarable,(hoisting- yes but not initialize )
+const - BlockScope, notReassignable, notRedeclarable,(hoisting- yes but not initialize)
+
+//3.What are data types in JavaScript?
+There are 8 data types in JavaScript:
+
+Primitive Types:
+-------------------
+Number
+Null
+Boolean
+BigInt
+String
+Symbol
+Undefined
+Non-Primitive:
+-------------------
+Object (Array, Function, etc.)
+
+//4. What is undefined vs null?
+undefined--- A variable is declared but not assigned  (type- undefined)
+null --- A variable is explicitly set to empty         (type- object)
+
+//5. What is hoisting in JavaScript?
+Answer:
+Hoisting is JavaScript's default behavior of moving declarations to the top of the current scope before code execution.
+
+Only declarations are hoisted, not initializations.
+
+//6. Explain scope in JavaScript.
+Answer:
+Scope is the context in which variables are declared and accessed.
+Types:
+Global scope
+Function scope(var)
+Block scope (with let and const)
+
+//7. Difference between == and ===?
+== loose equality operator (typeConversion,value)
+=== strict equality operator(nottypeConversion, value)
+
+//8. What is a closure?
+A closure is a function that remembers its outer variables even after the outer function has finished executing.
+
+or---------Function with access to outer function's variables
+
+
+//9. What are template literals in ES6?
+Answer:
+Template literals use backticks (`) and allow:
+Multiline strings
+Interpolation (${} for variables/expressions)
+
+//10. What is the difference between synchronous and asynchronous JavaScript?
+Synchronous: Code runs line by line, blocking further execution until one line finishes.
+Asynchronous: Code does not wait; it uses callbacks, promises, or async/await.
+
+************Functions & Objects in JavaScript (Q11 to Q16)**************
+11. Difference between function declaration and function expression?
+function declaration ----function func() {}
+function expression ----const func = function(){}
+
+
+13. What is a callback function?
+Answer:
+A callback is a function passed as an argument to another function and executed after some operation.
+
+
+14. What is this keyword in JavaScript?
+Answer:
+this refers to the object that is calling the function.
+this - is lexically scoped, i.e., inherited from the parent context.
+
+
+15. What is an object in JavaScript? How to access properties?
+Answer:
+An object is a collection of key–value pairs.
+17.How to access properties?
+dot notation
+using [""]
+
+
+
+16. How can you clone (copy) an object in JavaScript?
+Answer:
+✅ Methods to copy objects:
+Object.assign()
+Spread operator ...
+
+
+/*******************************************************************************************************************************************Control Statements**************************
+Control statements are fundamental programming constructs that dictate the flow of execution within a program. They enable a program to make decisions, repeat actions, or jump to different parts of the code based on specific conditions or requirements. 
+
+There are three primary categories of control statements:
+1- Desicion making statements
+if ---This executes a block of code only if a specified condition is true. 
+
+if else --- This executes one block of code if the condition is true and a different block if the condition is false.
+
+else if --- This allows for multiple conditions to be checked sequentially. The first else if condition that evaluates to true will have its corresponding block of code executed.
+
+switch ---This provides a way to execute different blocks of code based on the value of a single expression.
+
+Ternary operator (? :)--- This is a shorthand for a simple if...else statement, often used for assigning a value based on a condition.
+
+2 - Iteration (looping) statements
+for loop:-- Executes a block of code a specified number of times or for each item in a sequence.
+while loop: Executes a block of code as long as a condition remains true.
+do-while loop: Similar to a while loop, but guarantees that the block of code is executed at least once before the condition is checked.
+
+3 - Jump Statements:
+These statements transfer the flow of control to a different part of the program.
+break
+continue
+goto 
+
+
+
+*************difference between for, for..in, for..of  and  forEach()
+
+for  - use -     Traditional counter-based loop
+       works on- Array/String
+       returns-  index-based loop
+
+for..in - use -      Looping through object keys/indexes
+          works on -  Object/Array
+          return -     Keys or indexes
+
+for..of  - use -      looping through values
+          works on -   Array, Strings, Maps
+          return -     values only
+
+forEach()  -use -      loop through array with callback
+            works on-   arrays only 
+            return -     value + index
+
+            
+
+
+******forEach() can't use break or continue
+
+for...of is best for values
+
+for...in is best for object keys
+
+
+********************Functions***********************
+a function is a block of reusable code designed to perform a specific task or calculate a value. Functions are fundamental to organizing and structuring JavaScript applications, promoting code reusability and maintainability.
+
+
+Q1: What are First-Class Functions in JavaScript?
+Definition:
+In JavaScript, functions are first-class citizens, meaning:
+You can assign functions to variables
+Pass them as arguments
+Return them from other functions
+
+Q2: What is a Callback Function?
+Definition:
+A callback is a function passed as an argument to another function, which is then called inside the outer function.
+
+**************Scope*********************
+In JavaScript, scope defines the accessibility and visibility of variables, functions, and objects within different parts of your code. It determines where you can access and use a declared entity. JavaScript utilizes lexical scoping, meaning the scope of a variable is determined by its position in the source code at the time of writing, not at runtime.
+
+There are primarily four types of scope in JavaScript: 
+Global Scope:
+block scope:
+function scope:
+module scope:
+
+
+Q3: What is Execution Context?
+Execution Context is the environment in which JS code is executed and evaluated.
+There are 3 types:
+🔹 1. Global Execution Context (GEC)
+   2. Function Execution Context (FEC)
+   3. Eval Execution Context (rarely used)
+
+Q4: What is a Scope Chain?
+Scope Chain is the chain of lexical scopes used to resolve variable names.
+If a variable is not found in current scope, JS looks up to parent scopes until it finds it or reaches the global scope.
+
+************Array and their methods*************************
+In JavaScript, an array is an ordered, zero-indexed collection of values. Each value within an array is referred to as an element, and its position is indicated by a numerical index, starting from 0 for the first element. 
+methods-
+push
+pop 
+shift
+unshift
+short 
+merge
+concat
+reduce
+Map
+filter
+max
+etc.....
+
+******************Object************************************
+an object is a fundamental data structure used to store collections of data and more complex entities. Unlike primitive data types (like numbers, strings, booleans, null, undefined, and symbol), which hold a single value, objects can store multiple values as "keyed collections."
+Key Characteristics of JavaScript Objects:
+Key-Value Pairs (Properties):
+Dynamic Nature:
+Methods:
+Reference Values:
+
+Creating Objects:
+
+There are two primary ways to create objects in JavaScript: 
+Object Literal Syntax:{}
+Object Constructor Syntax:new object()
+
+Accessing and Modifying Properties:
+Properties can be accessed and modified using dot notation (object.property) or bracket notation (object['property']).
+
+---------------------------
+Object Destructuring
+Answer:
+Destructuring is a shorthand syntax to extract properties from objects into variables.
+
+-----------------------------
+4. JSON.stringify() vs JSON.parse()
+🎯 Interviewer: “What’s the difference between JSON.stringify() and JSON.parse()?”
+
+JSON.stringify() converts object → JSON string
+
+JSON.parse() converts JSON string → object
+
+------------------------------------
+ 5. Nested Objects and Arrays
+🎯 Interviewer: “How do you handle nested objects and arrays?”
+✅ Answer:
+We can access nested structures using dot/bracket notation. In complex cases, optional chaining ?. is useful to avoid errors.
+
+========================================================================
+PROMISES & ASYNC/AWAIT
+1. What is a Promise in JavaScript?
+ Definition:
+A Promise is an object in JavaScript that represents the future result of an asynchronous operation — either:
+
+✅ Success (resolved)
+
+❌ Failure (rejected)
+
+Pending – Initial state, neither fulfilled nor rejected
+
+
+
+===========================================================================================
+Async/await in JavaScript provides a more synchronous-looking syntax for working with asynchronous operations, particularly Promises. It simplifies the handling of asynchronous code, making it easier to read and maintain compared to traditional Promise chaining with .then() and .catch().
+
+//or
+
+async and await are syntax features that make working with Promises easier by writing asynchronous code in a synchronous style.
+
+async makes a function return a Promise.
+
+await pauses the execution until the Promise is resolved/rejected.
+
+
+========================================================================
+Asynchronous--
+
+setTimeout() and setInterval()
+--------------------------------
+
+setTimeout(fn, delay)
+Runs the function once after the given delay (in milliseconds).
+-----------------
+
+setInterval(fn, delay)
+Runs the function repeatedly after the given interval.
+
+
+===============================
+Callback Functions
+A callback is a function passed into another function as an argument and runs after some operation is completed.
+
+
+Callback Hell
+When callbacks are nested within callbacks, making code hard to read and maintain.
+
+============================================================
+Event Loop & Call Stack (Concept)--------
+
+JS engine uses an event loop to handle asynchronous tasks.
+
+Tasks like setTimeout, Promises, etc. go to the Web APIs, and when ready, pushed to the callback queue, waiting for the call stack to be empty.
+
+🔁 The event loop continuously checks if the call stack is empty, and if so, it pushes callback functions from the queue.
+
+=======================================================================
+/***objects******************
+ an object is a fundamental data structure used to store collections of related data and more complex entities. Objects are essentially collections of key-value pairs, where each key (or property name) is a unique identifier that maps to a specific value.
+
+ Key-Value Pairs:
+ Dynamic:
+ Versatile Values:
+ Prototype-based Inheritance:
+
+ *************Creating JavaScript Objects:
+ Object Literal (or Object Initializer):
+ new Object() Constructor
+ Object Constructor Functions:
+
+----------------------
+Object.keys(obj) – array of keys
+Object.values(obj) – array of values
+Object.entries(obj) – array of key-value pairs
+
+
+*/**************json*************
+JSON.stringify()
+Purpose: Converts a JavaScript object or value to a JSON string.
+JSON.stringify(value)
+
+ JSON.parse()
+Purpose: Converts a JSON string back into a JavaScript object.
+JSON.parse(text)
+
+===============================================
+try, catch, finally
+Purpose:
+Handle runtime errors without stopping the program.

@@ -1,0 +1,24 @@
+******events*******
+*event listner is a function or an object that "listens" for a specific event to  occur on an HTML element and then executes a  predefined function (known as an event handler or callback function) in responce.
+
+*event listeners are fundamental for creative interactive webPages, enabling responces to user actions like clicks, mouse movements, keyboard inputs, from submissions, and more.
+
+
+****Event propagation***** 
+describes how events, such as clicks or key presses, travel through the Document Object Model (DOM) tree when they are triggered. This process ensures that event handlers attached to different elements in the hierarchy can respond to the same event.
+There are three phases of event propagation:
+
+1- Capturing Phase:
+The event starts from the window object (the outermost element) and travels downwards through the DOM tree to the target element where the event originated. Event listeners set to capture the event in this phase will be triggered. This phase is typically less commonly used but can be enabled by setting the third argument of addEventListener() to true.
+
+2- Target Phase:
+The event reaches the actual element on which the event occurred. Any event listeners directly attached to this target element are executed during this phase. 
+
+3- Bubbling Phase:
+After reaching the target, the event then travels upwards through the DOM tree, from the target element back up to the window object. This is the default behavior for most events, and event listeners attached in this phase will be triggered as the event bubbles up.
+
+***********Controlling Event Propagation:********
+*event.stopPropagation():
+This method prevents the event from continuing its propagation in both the capturing and bubbling phases. This means any parent or ancestor elements with event handlers for the same event type will not be triggered.
+*event.preventDefault():
+This method prevents the default action associated with an event. For example, clicking a link usually navigates to a new page, but event.preventDefault() can stop this default navigation. It does not, however, stop the event from propagating.

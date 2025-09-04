@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adding paragraph  in webPage</title>
+</head>
+<body>
+  
+  <script>
+    function addParagraph(text){
+      //create paragraph
+      const paragraph = document.createElement('p');
+      //create textnode
+      const textnode = document.createTextNode(text);
+      //append the textnode
+      paragraph.appendChild(textnode);
+      // append the paragraph the body
+      document.body.appendChild(paragraph)
+    }
+    addParagraph("This is a dynamically added paragraph.");
+  </script>
+</body>
+</html>

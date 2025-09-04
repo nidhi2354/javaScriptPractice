@@ -1,0 +1,327 @@
+**data types**
+// primitive or immutiable data type => can not be change
+string
+symbol
+null
+number
+bigint
+boolean
+undefined
+
+//non-primitive  or refernece or mutable data type => can be change
+object
+array
+function
+
+*****************
+typeof null → "object" (JS bug)
+
+typeof [] → "object" (array is a type of object)
+
+typeof function() {} → "function" (only special case)
+
+*****operators**********
+1- Arithmetic Operators (Math operations)
++	 Addition	2 + 3	5
+-	 Subtraction	5 - 2	3
+*	 Multiplication	4 * 2	8
+/	 Division	6 / 2	3
+%	 Modulus	5 % 2	1
+** 	Exponent	2 ** 3	8
+++	Increment	let x = 1; x++	2
+--	Decrement
+
+2-  Assignment Operators
+=	x = 5	Assign value
++=	 x += 2	    x = x + 2
+-=	 x -= 1	    x = x - 1
+*=	 x *= 3	    x = x * 3
+/=	 x /= 2	    x = x / 2
+
+3- Comparison Operators (Return true/false)
+Operator	Meaning	Example
+==	Equal (value)	5 == "5" → ✅
+===	Equal (value + type)	5 === "5" → ❌
+!=	Not equal (value)	5 != "6" → ✅
+!==	Not equal (value + type)	5 !== "5" → ✅
+>	Greater than	6 > 3
+<	Less than	2 < 4
+>=	Greater than or equal to	4 >= 4
+<=	Less than or equal to	5 <= 5
+
+4-Logical Operators
+Operator	Meaning	Example
+&&	 AND	 true && true → ✅
+`		`
+!	NOT	!true → false
+
+
+5-  String Concatenation
+let name = "Nidhi";
+let greet = "Hello " + name; // "Hello Nidhi"
+
+6-  Ternary Operator
+let age = 18;
+let status = (age >= 18) ? "Adult" : "Minor";
+
+
+
+******Array******
+ //What is an Array?
+An array is a collection of items stored in a single variable.
+let fruits = ["apple", "banana", "mango"];
+
+// How to Access Values
+console.log(fruits[0]); // "apple"
+console.log(fruits[1]); // "banana"
+
+
+****** Array method*******
+//push() – Add at the end
+fruits.push("grape"); // ["apple", "banana", "mango", "grape"]
+
+//pop() – Remove last
+fruits.pop(); // removes "grape"
+
+//unshift() – Add at the beginning
+fruits.unshift("orange"); // ["orange", "apple", ...]
+
+//shift() – Remove first
+fruits.shift(); // removes "orange"
+
+length – Total elements
+console.log(fruits.length); // 3
+
+includes() – Check if value exists
+fruits.includes("banana"); // true
+
+indexOf() – Find position
+fruits.indexOf("banana"); // 1
+
+join() – Convert to string
+fruits.join(" - "); // "apple - banana - mango"
+
+slice(start, end) – Copy part (no change)
+fruits.slice(0, 2); // ["apple", "banana"] splice(start, 
+
+deleteCount, newItem) – Add/Remove
+fruits.splice(1, 1, "kiwi"); // replaces "banana" with "kiwi"
+
+Loop through Array
+fruits.forEach(function(fruit) {
+  console.log(fruit);
+});
+
+
+*****************************
+Map/ Filter / Reduce (Advance)
+let numbers = [1, 2, 3];
+
+
+//map() returns a new array by applying a function to each element of the original array.
+// map: double each value
+let doubled = numbers.map(n => n * 2); // [2, 4, 6]
+
+// filter() returns a new array containing only the elements that pass a condition (true/false test).
+// filter: even numbers
+let even = numbers.filter(n => n % 2 === 0); // [2]
+
+
+//reduce() processes all elements and returns a single value, like sum, product, average, etc.
+// reduce: sum all
+let sum = numbers.reduce((acc, val) => acc + val, 0); // 6
+
+*****************************string************************
+// What is a string?
+A string is a sequence of characters, written inside quotes (' ', " ", or ` `).
+
+let name = "Nidhi";
+
+****String Methods****
+
+1-length – Total characters
+let str = "hello";
+console.log(str.length); // 5
+
+
+2️⃣ toUpperCase() / toLowerCase()
+str.toUpperCase(); // "HELLO"
+str.toLowerCase(); // "hello"
+
+
+3️⃣ includes(substring) – Check if contains
+str.includes("he"); // true
+
+4- indexOf() – Find position
+str.indexOf("l"); // 2 (first "l")
+
+charAt(index) – Get character at position
+str.charAt(1); // "e"
+6️⃣ slice(start, end) – Cut out part
+str.slice(1, 4); // "ell"
+
+
+7️⃣ substring(start, end) – Same as slice (no negative index)
+str.substring(0, 3); // "hel"
+
+
+8️⃣ trim() – Remove spaces
+let msg = "  hello  ";
+msg.trim(); // "hello"
+
+
+9️⃣ replace() – Replace part of string
+let text = "I love Java";
+text.replace("Java", "JS"); // "I love JS"
+
+
+🔟 split() – Convert to array
+let str = "a,b,c";
+str.split(","); // ["a", "b", "c"]
+
+
+🔥 Bonus: Template Literals (` `)
+let name = "Nidhi";
+let msg = `Hello, ${name}!`; // Hello, Nidhi!
+
+
+****************** Object*******************
+//What is an Object in JavaScript?
+An object is a collection of key-value pairs.
+
+let user = {
+  name: "Nidhi",
+  age: 21,
+  isStudent: true
+};
+name, age, isStudent → keys (properties)
+
+"Nidhi", 21, true → values
+
+Accessing Object Values
+1️⃣ Dot Notation:
+console.log(user.name); // "Nidhi"
+
+
+2️⃣ Bracket Notation:
+console.log(user["age"]); // 21
+👉 Bracket notation is useful when key is stored in a variable or has special characters.
+
+🛠️ Updating / Adding / Deleting
+user.age = 22;           // update
+user.city = "Lucknow";   // add
+delete user.isStudent;   // delete
+
+
+🔁 Loop through Object
+Using for...in loop:
+for (let key in user) {
+  console.log(key, user[key]);
+}
+
+
+🧱 Nested Objects
+let student = {
+  name: "Nidhi",
+  marks: {
+    math: 90,
+    science: 95
+  }
+};
+
+console.log(student.marks.math); // 90
+
+
+
+🔥 ***************Object Methods (Important)**************
+
+Object.keys() → array of keys
+Object.keys(user); // ["name", "age", "city"]
+Object.values() → array of values
+
+
+Object.values(user); // ["Nidhi", 22, "Lucknow"]
+Object.entries() → array of [key, value] pairs
+Object.entries(user);
+// [["name", "Nidhi"], ["age", 22], ["city", "Lucknow"]]
+
+
+
+
+
+***********Function************
+//What is a Function?
+A function is a reusable block of code that performs a task.
+
+Basic Syntax:
+function greet() {
+  console.log("Hello, Nidhi!");
+}
+greet(); // Call the function
+
+
+
+🔄 Types of Functions
+1️⃣ Function Declaration
+function add(a, b) {
+  return a + b;
+}
+console.log(add(2, 3)); // 5
+
+
+
+2️⃣ Function Expression
+const sub = function(a, b) {
+  return a - b;
+};
+console.log(sub(5, 2)); // 3
+
+
+
+3️⃣ Arrow Function (ES6+)
+const mul = (a, b) => a * b;
+console.log(mul(2, 4)); // 8
+👉 One-line arrow functions auto-return value.
+
+
+
+4️⃣ Anonymous Function (no name)
+setTimeout(function() {
+  console.log("Hello after 1 sec");
+}, 1000);
+
+
+🧠 Important Concepts
+🔸 Parameters vs Arguments
+function greet(name) {  // parameter
+  console.log("Hello " + name);
+}
+greet("Nidhi");         // argument
+
+
+🔸 return Keyword
+Ends function & sends value back
+
+function square(n) {
+  return n * n;
+}
+let result = square(4); // 16
+
+
+
+🔸 Function inside object (Method)
+let user = {
+  name: "Nidhi",
+  greet: function() {
+    console.log("Hi " + this.name);
+  }
+};
+user.greet(); // "Hi Nidhi"
+
+🔸 Default Parameters
+function welcome(name = "Guest") {
+  console.log("Hello " + name);
+}
+welcome(); // Hello Guest
+
+

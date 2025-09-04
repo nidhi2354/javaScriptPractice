@@ -1,0 +1,9 @@
+**fetch API 
+the Fetch API provides an interface  for fetching(sending & receiving ) resources.
+
+it uses Request and response objects.
+
+The fetch() method is used to fetch a resources(data).
+
+let promise = fetch(url.[options])
+

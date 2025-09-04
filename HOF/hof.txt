@@ -1,0 +1,13 @@
+function *****
+
+1- first order function 
+       *arguments
+       *return type
+
+2 -  higher order function
+         *arguments
+         * returntype
+         *function
+         passed that is called hof
+
+
